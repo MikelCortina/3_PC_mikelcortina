@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/external/glfw/docs/CMakeLists.txt
+C:/Users/MikelCortinaAreitio/Downloads/cmake-4.2.0-rc2-windows-x86_64/cmake-4.2.0-rc2-windows-x86_64/share/cmake-4.2/Modules/FindDoxygen.cmake
+C:/Users/MikelCortinaAreitio/Downloads/cmake-4.2.0-rc2-windows-x86_64/cmake-4.2.0-rc2-windows-x86_64/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake
+C:/Users/MikelCortinaAreitio/Downloads/cmake-4.2.0-rc2-windows-x86_64/cmake-4.2.0-rc2-windows-x86_64/share/cmake-4.2/Modules/FindPackageMessage.cmake

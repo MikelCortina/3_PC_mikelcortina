@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\build\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A755DD2-1C39-37F3-BC09-7BFEFC182D0B}|OpenGLApp.vcxproj|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A755DD2-1C39-37F3-BC09-7BFEFC182D0B}|OpenGLApp.vcxproj|C:\\USERS\\MIKELCORTINAAREITIO\\DOWNLOADS\\PROYECTO1\\PROYECTO\\INCLUDE\\WINDOW.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Window.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A755DD2-1C39-37F3-BC09-7BFEFC182D0B}|OpenGLApp.vcxproj|C:\\USERS\\MIKELCORTINAAREITIO\\DOWNLOADS\\PROYECTO1\\PROYECTO\\INCLUDE\\APP.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Texture.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Texture.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A755DD2-1C39-37F3-BC09-7BFEFC182D0B}|OpenGLApp.vcxproj|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\CirculoMesh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\CircleMesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Mesh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Mesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Shader.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App - copia.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\App - copia.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\basic.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\stb_image.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A755DD2-1C39-37F3-BC09-7BFEFC182D0B}|OpenGLApp.vcxproj|C:\\PROGRAM FILES\\MICROSOFT VISUAL STUDIO\\2022\\COMMUNITY\\VC\\TOOLS\\MSVC\\14.44.35207\\INCLUDE\\STRING||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\right.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\left.vs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Shader.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\main.cpp",
+              "RelativeDocumentMoniker": "..\\src\\main.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\main.cpp",
+              "RelativeToolTip": "..\\src\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T14:28:14.669Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "basic.fs",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\basic.fs",
+              "RelativeDocumentMoniker": "..\\shaders\\basic.fs",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\basic.fs",
+              "RelativeToolTip": "..\\shaders\\basic.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T16:20:12.158Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\App.h",
+              "RelativeDocumentMoniker": "..\\include\\App.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\App.h",
+              "RelativeToolTip": "..\\include\\App.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-12T16:46:48.033Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Window.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Window.h",
+              "RelativeDocumentMoniker": "..\\include\\Window.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Window.h",
+              "RelativeToolTip": "..\\include\\Window.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:53:46.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Window.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Window.cpp",
+              "RelativeDocumentMoniker": "..\\src\\Window.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Window.cpp",
+              "RelativeToolTip": "..\\src\\Window.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:53:15.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CirculoMesh.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\CirculoMesh.cpp",
+              "RelativeDocumentMoniker": "..\\src\\CirculoMesh.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\CirculoMesh.cpp",
+              "RelativeToolTip": "..\\src\\CirculoMesh.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:45:03.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CircleMesh.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\CircleMesh.h",
+              "RelativeDocumentMoniker": "..\\include\\CircleMesh.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\CircleMesh.h",
+              "RelativeToolTip": "..\\include\\CircleMesh.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:43:45.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Texture.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Texture.h",
+              "RelativeDocumentMoniker": "..\\include\\Texture.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Texture.h",
+              "RelativeToolTip": "..\\include\\Texture.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:40:02.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Mesh.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Mesh.cpp",
+              "RelativeDocumentMoniker": "..\\src\\Mesh.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Mesh.cpp",
+              "RelativeToolTip": "..\\src\\Mesh.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:42:29.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mesh.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Mesh.h",
+              "RelativeDocumentMoniker": "..\\include\\Mesh.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Mesh.h",
+              "RelativeToolTip": "..\\include\\Mesh.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:40:34.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Shader.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Shader.cpp",
+              "RelativeDocumentMoniker": "..\\src\\Shader.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Shader.cpp",
+              "RelativeToolTip": "..\\src\\Shader.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:39:14.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Shader.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Shader.h",
+              "RelativeDocumentMoniker": "..\\include\\Shader.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\Shader.h",
+              "RelativeToolTip": "..\\include\\Shader.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:38:37.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App - copia.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App - copia.cpp",
+              "RelativeDocumentMoniker": "..\\src\\App - copia.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App - copia.cpp",
+              "RelativeToolTip": "..\\src\\App - copia.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:37:20.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App - copia.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\App - copia.h",
+              "RelativeDocumentMoniker": "..\\include\\App - copia.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\App - copia.h",
+              "RelativeToolTip": "..\\include\\App - copia.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-25T16:36:45.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "string",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\string",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-19T16:04:47.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "color.vs",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.vs",
+              "RelativeDocumentMoniker": "..\\shaders\\color.vs",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.vs",
+              "RelativeToolTip": "..\\shaders\\color.vs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-18T17:12:30.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "color.fs",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.fs",
+              "RelativeDocumentMoniker": "..\\shaders\\color.fs",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\color.fs",
+              "RelativeToolTip": "..\\shaders\\color.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-18T17:12:24.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "stb_image.h",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\stb_image.h",
+              "RelativeDocumentMoniker": "..\\include\\stb_image.h",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\include\\stb_image.h",
+              "RelativeToolTip": "..\\include\\stb_image.h",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-12T16:22:21.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "right.vs",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\right.vs",
+              "RelativeDocumentMoniker": "..\\shaders\\right.vs",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\right.vs",
+              "RelativeToolTip": "..\\shaders\\right.vs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T16:20:11.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "left.vs",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\left.vs",
+              "RelativeDocumentMoniker": "..\\shaders\\left.vs",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\shaders\\left.vs",
+              "RelativeToolTip": "..\\shaders\\left.vs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-11T16:20:11.932Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App.cpp",
+              "RelativeDocumentMoniker": "..\\src\\App.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\App.cpp",
+              "RelativeToolTip": "..\\src\\App.cpp",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwE4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-04T16:40:01.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Texture.cpp",
+              "DocumentMoniker": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Texture.cpp",
+              "RelativeDocumentMoniker": "..\\src\\Texture.cpp",
+              "ToolTip": "C:\\Users\\MikelCortinaAreitio\\Downloads\\Proyecto1\\Proyecto\\src\\Texture.cpp",
+              "RelativeToolTip": "..\\src\\Texture.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-25T16:39:37.656Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

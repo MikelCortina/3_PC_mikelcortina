@@ -1,0 +1,12 @@
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/glad.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/OpenGLApp.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/INSTALL.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/CMakeFiles/uninstall.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/CMakeFiles/INSTALL.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/CMakeFiles/ALL_BUILD.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/src/CMakeFiles/glfw.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/src/CMakeFiles/update_mappings.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/src/CMakeFiles/INSTALL.dir
+C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/external/glfw/docs/CMakeFiles/INSTALL.dir

@@ -1,0 +1,257 @@
+#include "App.h"
+#include <iostream>
+#include <fstream>
+#include <sstream>
+#define STB_IMAGE_IMPLEMENTATION
+#include "stb_image.h"
+
+// Definiciones de la clase App (constructor y destructor)
+App::App() {
+    init();
+}
+
+App::~App() {
+    cleanup();
+}
+
+
+void App::init() {
+    if (!glfwInit()) {
+        std::cerr << "Error iniciando GLFW\n";
+        exit(-1);
+    }
+
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
+    glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
+    glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
+
+    window = glfwCreateWindow(800, 600, "Triángulo con cambio de shader", NULL, NULL);
+    if (!window) {
+        std::cerr << "Error creando ventana\n";
+        glfwTerminate();
+        exit(-1);
+    }
+
+    glfwMakeContextCurrent(window);
+
+    if (!gladLoadGLLoader((GLADloadproc)glfwGetProcAddress)) {
+        std::cerr << "Error iniciando GLAD\n";
+        exit(-1);
+    }
+
+    glViewport(0, 0, 800, 600);
+
+    initShaders();
+    initTriangle();
+    initTexture("../resources/Minecraft.png");
+
+}
+
+
+std::string App::loadShaderSource(const std::string& path) {
+    std::ifstream file(path);
+    if (!file.is_open()) {
+        std::cerr << "No se pudo abrir el shader: " << path << "\n";
+
+        return "";
+    }
+
+    std::stringstream buffer;
+    buffer << file.rdbuf();
+    return buffer.str();
+}
+void App::initTexture(const std::string& texturePath) {
+    glGenTextures(1, &textureID);
+    glBindTexture(GL_TEXTURE_2D, textureID);
+
+    // Configuración básica
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_LINEAR);
+    glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+
+    // Cargar imagen con stb_image
+    int width, height, nrChannels;
+    stbi_set_flip_vertically_on_load(true); // OpenGL usa origen abajo-izquierda
+    unsigned char* data = stbi_load(texturePath.c_str(), &width, &height, &nrChannels, 0);
+
+    if (!data) {
+        std::cerr << "? Error cargando textura: " << texturePath << " (stbi_load devolvió NULL)\n";
+        return;
+    }
+
+    GLenum imageFormat = GL_RGB;
+    GLenum internalFormat = GL_RGB;
+    if (nrChannels == 1) {
+        imageFormat = internalFormat = GL_RED;
+    }
+    else if (nrChannels == 3) {
+        imageFormat = internalFormat = GL_RGB;
+    }
+    else if (nrChannels == 4) {
+        imageFormat = internalFormat = GL_RGBA;
+    }
+    else {
+        std::cerr << "Advertencia: nº canales inesperado: " << nrChannels << "\n";
+    }
+
+    // Subir textura
+    glTexImage2D(GL_TEXTURE_2D, 0, internalFormat, width, height, 0, imageFormat, GL_UNSIGNED_BYTE, data);
+    glGenerateMipmap(GL_TEXTURE_2D);
+
+    // Liberar imagen CPU
+    stbi_image_free(data);
+
+    // Desbindear textura (opcional)
+    glBindTexture(GL_TEXTURE_2D, 0);
+}
+unsigned int App::createShaderProgram(const std::string& vertexPath, const std::string& fragmentPath) {
+    std::string vertexCode = loadShaderSource(vertexPath);
+    std::string fragmentCode = loadShaderSource(fragmentPath);
+
+    if (vertexCode.empty() || fragmentCode.empty()) return 0;
+
+    const char* vShaderCode = vertexCode.c_str();
+    const char* fShaderCode = fragmentCode.c_str();
+
+
+    unsigned int vertexShader = glCreateShader(GL_VERTEX_SHADER);
+    glShaderSource(vertexShader, 1, &vShaderCode, nullptr);
+    glCompileShader(vertexShader);
+
+    int success;
+    char infoLog[512];
+    glGetShaderiv(vertexShader, GL_COMPILE_STATUS, &success);
+    if (!success) {
+        glGetShaderInfoLog(vertexShader, 512, nullptr, infoLog);
+        std::cerr << "Error compilando Vertex Shader (" << vertexPath << "):\n" << infoLog << "\n";
+    }
+
+
+    unsigned int fragmentShader = glCreateShader(GL_FRAGMENT_SHADER);
+    glShaderSource(fragmentShader, 1, &fShaderCode, nullptr);
+    glCompileShader(fragmentShader);
+
+    glGetShaderiv(fragmentShader, GL_COMPILE_STATUS, &success);
+    if (!success) {
+        glGetShaderInfoLog(fragmentShader, 512, nullptr, infoLog);
+        std::cerr << "Error compilando Fragment Shader (" << fragmentPath << "):\n" << infoLog << "\n";
+    }
+
+    unsigned int program = glCreateProgram();
+    glAttachShader(program, vertexShader);
+    glAttachShader(program, fragmentShader);
+    glLinkProgram(program);
+
+    glGetProgramiv(program, GL_LINK_STATUS, &success);
+    if (!success) {
+        glGetProgramInfoLog(program, 512, nullptr, infoLog);
+        std::cerr << "Error linkeando Shader Program:\n" << infoLog << "\n";
+    }
+
+
+    glDeleteShader(vertexShader);
+    glDeleteShader(fragmentShader);
+
+    return program;
+}
+
+
+void App::initShaders() {
+
+    shaderProgramLeft = createShaderProgram("../shaders/left.vs", "../shaders/basic.fs");
+    shaderProgramRight = createShaderProgram("../shaders/right.vs", "../shaders/basic.fs");
+
+    
+
+    currentShader = shaderProgramLeft;
+}
+
+
+
+// Inicialización del VAO/VBO para el triángulo
+void App::initTriangle() {
+    // Dos triángulos que forman un cuadrado
+    float vertices[] = {
+        // Posición        // Coordenadas UV
+        -0.5f, -0.5f, 0.0f,  0.0f, 0.0f,
+         0.5f, -0.5f, 0.0f,  1.0f, 0.0f,
+         0.5f,  0.5f, 0.0f,  1.0f, 1.0f,
+
+        -0.5f, -0.5f, 0.0f,  0.0f, 0.0f,
+         0.5f,  0.5f, 0.0f,  1.0f, 1.0f,
+        -0.5f,  0.5f, 0.0f,  0.0f, 1.0f
+    };
+
+    // Creamos el VAO y VBO
+    glGenVertexArrays(1, &VAO);
+    glBindVertexArray(VAO);
+
+    glGenBuffers(1, &VBO);
+    glBindBuffer(GL_ARRAY_BUFFER, VBO);
+    glBufferData(GL_ARRAY_BUFFER, sizeof(vertices), vertices, GL_STATIC_DRAW);
+
+    // Atributo: posición (location = 0)
+    glVertexAttribPointer(0, 3, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)0);
+    glEnableVertexAttribArray(0);
+
+    // Atributo: texcoord (location = 1) -> IMPORTANTE: habilitar antes de desbindear el VAO
+    glVertexAttribPointer(1, 2, GL_FLOAT, GL_FALSE, 5 * sizeof(float), (void*)(3 * sizeof(float)));
+    glEnableVertexAttribArray(1);
+
+    // Limpieza de binds
+    glBindBuffer(GL_ARRAY_BUFFER, 0);
+    glBindVertexArray(0);
+}
+void App::run() {
+    mainLoop();
+}
+void App::mainLoop() {
+    float position = -1.0f;
+    bool ezkerra = true;
+
+    // Nos aseguramos de usar el shader correcto antes de setear uniforms relevantes.
+    // Si quieres cambiar de shader dinámicamente, haz glUseProgram(...) antes de setear uniforms cada vez.
+    while (!glfwWindowShouldClose(window)) {
+        glClear(GL_COLOR_BUFFER_BIT);
+
+        // Movimiento horizontal
+        if (position >= 1.0f) ezkerra = true;
+        if (position <= -1.0f) ezkerra = false;
+        position += ezkerra ? -0.01f : 0.01f;
+
+        // Usar shader
+        glUseProgram(shaderProgramRight);
+
+        // Activar unidad de textura 0 y bindear la textura
+        glActiveTexture(GL_TEXTURE0);
+        glBindTexture(GL_TEXTURE_2D, textureID);
+
+        // Asegurarnos que el uniform del sampler está apuntando a la unidad 0
+        int locSampler = glGetUniformLocation(shaderProgramRight, "ourTexture");
+        if (locSampler != -1) glUniform1i(locSampler, 0);
+
+        // Pasar otros uniforms
+        int locLocation = glGetUniformLocation(shaderProgramRight, "locationShader");
+        if (locLocation != -1) glUniform3f(locLocation, position, 0.0f, 0.0f);
+
+        // Dibujar
+        glBindVertexArray(VAO);
+        glDrawArrays(GL_TRIANGLES, 0, 6);
+
+        // Swap y poll
+        glfwSwapBuffers(window);
+        glfwPollEvents();
+    }
+}
+// Limpieza de recursos
+void App::cleanup() {
+    glDeleteVertexArrays(1, &VAO);
+    glDeleteBuffers(1, &VBO);
+    glDeleteBuffers(1, &EBO);
+    glDeleteProgram(shaderProgramLeft);
+    glDeleteProgram(shaderProgramRight);
+
+    glfwDestroyWindow(window);
+    glfwTerminate();
+}

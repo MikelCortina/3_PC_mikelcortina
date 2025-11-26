@@ -1,0 +1,12 @@
+﻿  Building Custom Rule C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/CMakeLists.txt
+  CMake is re-running because C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/generate.stamp is out-of-date.
+    the file 'C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/CMakeLists.txt'
+    is newer than 'C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/generate.stamp.depend'
+    result='-1'
+  CMake Error at CMakeLists.txt:1:
+    Parse error.  Expected a command name, got unquoted argument with text
+    "ÔÇï".
+  
+  
+  -- Configuring incomplete, errors occurred!
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(254,5): error MSB8066: Compilación personalizada de "C:\Users\MikelCortinaAreitio\Downloads\Proyecto1\Proyecto\CMakeLists.txt" terminada con el código 1.

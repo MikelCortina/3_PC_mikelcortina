@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\MikelCortinaAreitio\Downloads\Proyecto1\Proyecto\src\App.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\MikelCortinaAreitio\Downloads\Proyecto1\Proyecto\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\MikelCortinaAreitio\Downloads\Proyecto1\Proyecto\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7515014B-CD01-3699-BA29-C75D6E85E754}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

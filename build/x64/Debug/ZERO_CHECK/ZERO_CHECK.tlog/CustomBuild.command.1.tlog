@@ -1,0 +1,10 @@
+^C:\USERS\MIKELCORTINAAREITIO\DOWNLOADS\PROYECTO1\PROYECTO\BUILD\CMAKEFILES\C54A2C635AE99093130A32F6401F236B\GENERATE.STAMP.RULE
+setlocal
+C:\Users\MikelCortinaAreitio\Downloads\cmake-4.2.0-rc2-windows-x86_64\cmake-4.2.0-rc2-windows-x86_64\bin\cmake.exe -SC:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto -BC:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/OpenGLApp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

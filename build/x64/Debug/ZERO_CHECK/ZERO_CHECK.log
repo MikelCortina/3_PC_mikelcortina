@@ -1,0 +1,14 @@
+﻿  1>Checking Build System
+  CMake is re-running because C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/generate.stamp is out-of-date.
+    the file 'C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/CMakeLists.txt'
+    is newer than 'C:/Users/MikelCortinaAreitio/Downloads/Proyecto1/Proyecto/build/CMakeFiles/generate.stamp.depend'
+    result='-1'
+  CMake Error at CMakeLists.txt:1:
+    Parse error.  Expected a command name, got unquoted argument with text
+    "ÔÇï".
+  
+  
+  -- Configuring incomplete, errors occurred!
+  CMake Configure step failed.  Build files cannot be regenerated correctly.  Attempting to stop IDE build.
+  El sistema no encuentra la etiqueta por lotes especificada: VCEnd
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppCommon.targets(237,5): error MSB8066: Compilación personalizada de "C:\Users\MikelCortinaAreitio\Downloads\Proyecto1\Proyecto\build\CMakeFiles\c54a2c635ae99093130a32f6401f236b\generate.stamp.rule" terminada con el código 1.
